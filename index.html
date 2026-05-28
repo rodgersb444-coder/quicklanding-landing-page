@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Landing Page Prototype — Freelance MVP</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <img src="logo.svg" alt="QuickLanding" class="logo">
+      <h1>Landing pages that turn visitors into leads</h1>
+      <p class="lead">Fast, demo-ready landing pages for small businesses and solo entrepreneurs.</p>
+      <a class="cta" href="#contact">Get a Quick Quote</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="problem">
+      <h2>The problem</h2>
+      <p>Many small businesses need a concise, conversion-focused landing page but lack the time or budget for a full website.</p>
+    </section>
+
+    <section id="solution">
+      <h2>The solution</h2>
+      <ul>
+        <li>Fast delivery (3–7 days)</li>
+        <li>Responsive, modern layout</li>
+        <li>Clear CTA and contact flow</li>
+      </ul>
+    </section>
+
+    <section id="features">
+      <h2>What's included (MVP)</h2>
+      <ul>
+        <li>Hero with headline and CTA</li>
+        <li>Features / benefits section</li>
+        <li>Simple contact/demo instructions</li>
+        <li>README and 1-page case summary</li>
+      </ul>
+    </section>
+
+    <section id="pricing">
+      <h2>Pricing</h2>
+      <p>Fixed-price MVP: $150–$600 (example)</p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact / Next steps</h2>
+      <p>Ready to start? Provide your headline, a logo, and a short description — or keep these placeholders.</p>
+
+      <form id="contact-form" action="https://formspree.io/f/your-form-id" method="POST">
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" placeholder="Your name" required>
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" placeholder="you@example.com" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" placeholder="Tell me about your project"></textarea>
+
+        <input type="hidden" name="_subject" value="New landing page lead">
+        <button type="submit">Send message</button>
+      </form>
+
+      <p class="form-note">Form posts to Formspree — replace `your-form-id` in `action` with your Formspree form ID.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">Related: [[Freelancing — start next build]]</div>
+  </footer>
+</body>
+</html>
